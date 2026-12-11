@@ -1,20 +1,20 @@
-# Job digest - 2026-12-10
+# Job digest - 2026-12-11
 
-**68 open roles** across 48 firms.
+**67 open roles** across 48 firms.
 
-### New-grad / full-time (35)
+### New-grad / full-time (36)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Crusoe Energy** (Cleantech) - [Associate / Senior Associate, Corporate Development](https://jobs.ashbyhq.com/Crusoe/5635688b-3bfa-4232-9c67-1a789e513dee) - San Francisco, CA - US
 - **Crusoe Energy** (Cleantech) - [People Science Consultant](https://jobs.ashbyhq.com/Crusoe/07a5c2e7-f4f0-4201-8942-db9bb69a6731) - Denver, CO - US; San Francisco, CA - US
 - **Crusoe Energy** (Cleantech) - [Associate, Capital Markets](https://jobs.ashbyhq.com/Crusoe/e44b207c-7b8a-47d0-8690-34eb5dfa8478) - San Francisco, CA - US
-- **Duke Energy** (Cleantech) - [IT Telecom Analyst – Telecom Power Engineering](https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Raleigh-NC/IT-Telecom-Analyst---Telecom-Power-Engineering_R42676) - Raleigh, NC
 - **Fervo Energy** (Cleantech) - [Energy Associate, Geoblock](https://job-boards.greenhouse.io/fervoenergy/jobs/4432673009) - Houston, TX; Oakland, CA; Reno, NV
 - **ON.energy** (Cleantech) - [Corporate Development Associate](https://job-boards.greenhouse.io/onenergy/jobs/4465949009) - United States
 - **Redwood Materials** (Cleantech) - [Logistics Analyst (Inbound/Outbound)](https://boards.greenhouse.io/redwoodmaterials/jobs/6222749004?gh_jid=6222749004) - McCarran, NV
 - **Voltus** (Cleantech) - [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) - REMOTE
 - **Crux Climate** (Climate Finance) - [Associate, Structuring (Debt Capital Markets)](https://jobs.ashbyhq.com/cruxclimate/e28f7f75-3d91-4664-b332-1978cb8ea8de) - REMOTE
 - **Gunvor Group** (Commodities) - [EPA Trading Compliance Analyst](https://www.adzuna.com/details/5989459315?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
+- **Trafigura** (Commodities) - [Trading Compliance Analyst](https://www.adzuna.com/details/5992491821?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Deloitte** (Consulting) - [Project Analyst, Sanctions Forensics and Investigations](https://www.adzuna.com/details/5891642866?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 - **Keystone Strategy** (Consulting) - [Summer Consultant, MBA (2027)](https://www.keystone.com/careers?gh_jid=8400450) - Boston, New York, San Francisco, Seattle, Washington D.C.
 - **Charles River Associates** (Energy Consulting) - [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) - Washington, DC, United States
@@ -26,6 +26,7 @@
 - **World Resources Institute** (Energy Policy) - [Clean Energy Associate](https://wri.wd501.myworkdayjobs.com/en-US/WRI/job/Washington-DC-United-States/Clean-Energy-Associate_2026-JR100592) - Washington, D.C., United States
 - **Bonneville Power Administration** (Government) - [Operations Research Analyst](https://www.usajobs.gov:443/job/895223700) - Portland, Oregon
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
+- **DHS Headquarters** (Government) - [Program Analyst (Data Analytics)](https://www.usajobs.gov:443/job/896201300) - Washington, District of Columbia
 - **Defense Technology Security Administration** (Government) - [Export Control Analyst](https://www.usajobs.gov:443/job/896017900) - Alexandria, Virginia
 - **Executive Director, Office of Acquisition, Logistics and Construction** (Government) - [Procurement Analyst](https://www.usajobs.gov:443/job/895857400) - Location Negotiable After Selection
 - **Library of Congress** (Government) - [Analyst in Environmental Policy (Air Pollution)](https://www.usajobs.gov:443/job/895655000) - Washington, District of Columbia
@@ -36,27 +37,25 @@
 - **Rystad Energy** (Market Intelligence) - [Market Analyst, Oil & Gas](https://apply.workable.com/j/33B0164548) - Kuala Lumpur, Federal Territory of Kuala Lumpur
 - **Clearway Energy** (Renewable Developer) - [Associate, Strategy](https://job-boards.greenhouse.io/clearwayjobs/jobs/5313329007) - San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8466373) - Atlanta, Georgia, United States; Chicago, Illinois, United States; New York City, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8224715) - Atlanta, Georgia, United States; Dallas, Texas, United States; Chicago, Illinois, United States; Los Angeles, California, United States; Los Angeles, California, United States; New York City, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8384698) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
+- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - Atlanta, Georgia, United States; Chicago, Illinois, United States; New York City, New York, United States
+- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8353044) - Atlanta, Georgia, United States; Dallas, Texas, United States; Chicago, Illinois, United States; Los Angeles, California, United States; Los Angeles, California, United States; New York City, New York, United States
+- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385662) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
 ### Internships (4)
 
 - **The Brattle Group** (Energy Consulting) - [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) - Boston, Massachusetts, United States
-- **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) - Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States
+- **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) - Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States
 - **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
-### Remote (school-year workable) (2)
+### Remote (school-year workable) (1)
 
-- **Jupiter Intelligence** (Climate Data) - [Quantitative Economic Modeler - Contractor](https://jobs.lever.co/jupiterintel/a5004b2b-3724-417d-bdca-eaba0d760e93) - REMOTE
 - **CAISO** (Grid) - [Energy Data Acquisition Specialist (Hybrid or Remote)](https://jobs.smartrecruiters.com/CaliforniaISO/744000160679513) - REMOTE
 
-### Other matches (27)
+### Other matches (26)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [New Markets Growth, Utility Partnerships](https://jobs.ashbyhq.com/base-power/f7d60b6b-45fa-4deb-b86e-423ffb92f387) - Austin, TX
-- **Duke Energy** (Cleantech) - [Research Specialist I OR Research Specialist II](https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Research-Specialist-I-OR-Research-Specialist-II_R42698) - Charlotte NC; Plainfield IN
 - **Moment Energy** (Cleantech) - [Battery Data Scientist - Diagnostics and Prognostics](https://job-boards.greenhouse.io/momentenergy/jobs/4530177009) - Surrey, BC
 - **Keystone Strategy** (Consulting) - [Full-Time Economist 2027 ](https://www.keystone.com/careers?gh_jid=8147819) - Boston, New York City, San Francisco, Seattle, Washington D.C.
 - **McKinsey & Company** (Consulting) - [Specialist - Metals and Critical Minerals](https://www.adzuna.com/details/5945532880?utm_medium=api&utm_source=7de842cf) - Boston, Suffolk County
@@ -64,12 +63,13 @@
 - **Air Mobility Command** (Government) - [LOGISTICS MANAGEMENT SPECIALIST](https://www.usajobs.gov:443/job/895605900) - Scott AFB, Illinois
 - **Bonneville Power Administration** (Government) - [Industry Economist](https://www.usajobs.gov:443/job/895378300) - Portland, Oregon
 - **Bureau of Economic Analysis** (Government) - [Economist](https://www.usajobs.gov:443/job/889011800) - Suitland, Maryland
-- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/893670700) - Cleveland, Ohio; Green Bay, Wisconsin; Oklahoma City, Oklahoma; Provo, Utah
-- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Spanish) - Part-Time](https://www.usajobs.gov:443/job/893680400) - Chicago, Illinois; Dallas, Texas
+- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/893670700) - Cleveland, Ohio; Green Bay, Wisconsin; Oklahoma City, Oklahoma
+- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Spanish) - Part-Time](https://www.usajobs.gov:443/job/893680400) - Chicago, Illinois
 - **Bureau of Reclamation** (Government) - [Economist](https://www.usajobs.gov:443/job/895939500) - Lakewood, Colorado
 - **Department of Energy Headquarters** (Government) - [Public Affairs Specialist](https://www.usajobs.gov:443/job/895723800) - Washington, District of Columbia
 - **Department of State Headquarters** (Government) - [ Economist (Instructor) - Direct Hire Authority](https://www.usajobs.gov:443/job/893591400) - Washington, District of Columbia
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
+- **Federal Emergency Management Agency** (Government) - [Logistics Management Specialist](https://www.usajobs.gov:443/job/896196800) - Philadelphia, Pennsylvania
 - **Millennium Challenge Corporation** (Government) - [Development Policy Officer, MC-301-4B](https://www.usajobs.gov:443/job/895859700) - Washington, District of Columbia
 - **Office of the Secretary of Transportation** (Government) - [Aviation Policy Advisor (ICAO Attache) (Open to both U.S. Citizens and Federal Employees)](https://www.usajobs.gov:443/job/894497500) - Multiple Locations
 - **Office of the U.S. Trade Representative** (Government) - [International Economist](https://www.usajobs.gov:443/job/895262100) - District of Columbia, District of Columbia
@@ -77,15 +77,16 @@
 - **Treasury, Departmental Offices** (Government) - [International Economist](https://www.usajobs.gov:443/job/895990300) - Washington, District of Columbia
 - **Treasury, Departmental Offices** (Government) - [Policy Advisor](https://www.usajobs.gov:443/job/895221700) - Washington, District of Columbia
 - **United States Fleet Forces Command** (Government) - [Logistics Management Specialist](https://www.usajobs.gov:443/job/895341600) - Fort Gordon, Georgia
-- **ERCOT** (Grid) - [Advisor - Grid Interconnection](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Principal--Grid-Interconnection_R2333-1) - Austin, TX
 - **Urban Institute** (Think Tank) - [Research Assistant (Family and Financial Well-Being)](https://urban.wd115.myworkdayjobs.com/en-US/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1) - The Urban Institute (DC)
 - **Flexport** (Trade & Supply Chain) - [Customs Specialist](https://job-boards.greenhouse.io/flexport/jobs/8286860) - Los Angeles, California, United States
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 12, total open matches: 88._
+_Companies checked: 99, errors: 14, total open matches: 84._
 
 Companies that failed this run (check slug/config):
+- Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
+- ERCOT: HTTPError: 429 Client Error: Too Many Requests for url: https://ercot.wd1.myworkdayjobs.com/wday/cxs/ercot/ercot_careers/jobs
 - Baker Tilly: HTTPError: 429 Client Error: Too Many Requests for url: https://bakertilly.wd5.myworkdayjobs.com/wday/cxs/bakertilly/BTCareers/jobs
 - ICF: HTTPError: 429 Client Error: Too Many Requests for url: https://icf.wd5.myworkdayjobs.com/wday/cxs/icf/ICFExternal_Career_Site/jobs
 - Guidehouse: HTTPError: 429 Client Error: Too Many Requests for url: https://guidehouse.wd1.myworkdayjobs.com/wday/cxs/guidehouse/External/jobs
