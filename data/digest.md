@@ -1,6 +1,6 @@
 # Job digest - 2026-12-17
 
-**75 open roles** across 50 firms.
+**74 open roles** across 49 firms.
 
 ### New-grad / full-time (38)
 
@@ -39,7 +39,7 @@
 - **Apex Clean Energy** (Renewable Developer) - [Energy Markets Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167014726) - Charlottesville, VA, United States
 - **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5327910007) - San Diego, California, United States; San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - REMOTE
+- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8477952) - REMOTE
 - **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8224715) - Atlanta, Georgia, United States; Dallas, Texas, United States; Los Angeles, California, United States; New York City, New York, United States
 - **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385662) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
@@ -53,7 +53,7 @@
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (31)
+### Other matches (30)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [New Markets Growth](https://jobs.ashbyhq.com/base-power/f7d60b6b-45fa-4deb-b86e-423ffb92f387) - Austin, TX
@@ -67,7 +67,7 @@
 - **World Resources Institute** (Energy Policy) - [Climate Finance & Investment Adviser Rwanda](https://wri.wd501.myworkdayjobs.com/en-US/WRI/job/Kigali-Rwanda/Climate-Finance---Investment-Adviser-Rwanda_2026-JR100633) - Kigali, Rwanda
 - **Bonneville Power Administration** (Government) - [Industry Economist](https://www.usajobs.gov:443/job/895378300) - Portland, Oregon
 - **Bureau of Economic Analysis** (Government) - [Economist](https://www.usajobs.gov:443/job/889011800) - Suitland, Maryland
-- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/894988500) - Green Bay, Wisconsin; Oklahoma City, Oklahoma
+- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/894988500) - Green Bay, Wisconsin; Oklahoma City, Oklahoma; Raleigh, North Carolina
 - **Bureau of Labor Statistics** (Government) - [Economic Assistant (Spanish) - Part-Time](https://www.usajobs.gov:443/job/893680400) - Chicago, Illinois
 - **Bureau of Reclamation** (Government) - [Economist](https://www.usajobs.gov:443/job/895861100) - Lakewood, Colorado
 - **Customs and Border Protection** (Government) - [Customs Entry Officer](https://www.usajobs.gov:443/job/896367100) - Multiple Locations
@@ -77,7 +77,6 @@
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
 - **Foreign Agricultural Service** (Government) - [Public Affairs Specialist](https://www.usajobs.gov:443/job/896310300) - Kansas City, Missouri
 - **Headquarters, NASA** (Government) - [Export Control Specialist (Direct Hire)](https://www.usajobs.gov:443/job/896886000) - Washington, District of Columbia
-- **Millennium Challenge Corporation** (Government) - [Development Policy Officer, MC-301-4B](https://www.usajobs.gov:443/job/895859700) - Washington, District of Columbia
 - **Office of the Secretary of Transportation** (Government) - [Aviation Policy Advisor (ICAO Attache) (Open to both U.S. Citizens and Federal Employees)](https://www.usajobs.gov:443/job/894497500) - Multiple Locations
 - **Office of the U.S. Trade Representative** (Government) - [International Economist](https://www.usajobs.gov:443/job/895262100) - District of Columbia, District of Columbia
 - **Securities and Exchange Commission** (Government) - [Financial Economist](https://www.usajobs.gov:443/job/885040000) - Washington, District of Columbia
@@ -88,7 +87,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 13, total open matches: 94._
+_Companies checked: 99, errors: 14, total open matches: 94._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -102,5 +101,6 @@ Companies that failed this run (check slug/config):
 - Environmental Defense Fund: HTTPError: 429 Client Error: Too Many Requests for url: https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv_edf/EDF_External_Careers/jobs
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
+- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
