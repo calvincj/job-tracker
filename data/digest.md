@@ -2,7 +2,7 @@
 
 **70 open roles** across 44 firms.
 
-### New-grad / full-time (40)
+### New-grad / full-time (41)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -17,6 +17,7 @@
 - **Voltus** (Cleantech) - [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) - REMOTE
 - **Crux Climate** (Climate Finance) - [Associate, Structuring (Debt Capital Markets)](https://jobs.ashbyhq.com/cruxclimate/6f092ed3-c7e8-4025-82e0-ef8300c24f69) - REMOTE
 - **Gunvor Group** (Commodities) - [EPA Trading Compliance Analyst](https://www.adzuna.com/details/5989459315?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
+- **Trafigura** (Commodities) - [Trading Compliance Analyst](https://www.adzuna.com/details/5992491821?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Deloitte** (Consulting) - [Project Analyst, Sanctions Forensics and Investigations](https://www.adzuna.com/details/5891642866?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 - **Keystone Strategy** (Consulting) - [Summer Consultant, MBA (2027)](https://www.keystone.com/careers?gh_jid=8400450) - Boston, New York, San Francisco, Seattle, Washington D.C.
 - **Charles River Associates** (Energy Consulting) - [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) - Washington, DC, United States
@@ -39,24 +40,24 @@
 - **Rystad Energy** (Market Intelligence) - [Market Analyst, Oil & Gas](https://apply.workable.com/j/33B0164548) - Kuala Lumpur, Federal Territory of Kuala Lumpur
 - **Apex Clean Energy** (Renewable Developer) - [Grid Integration Summer Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167963989) - Charlottesville, VA, United States
 - **Apex Clean Energy** (Renewable Developer) - [Energy Markets Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167014726) - Charlottesville, VA, United States
-- **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5327910007) - San Diego, California, United States; San Francisco, California, United States
+- **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5312868007) - San Diego, California, United States; San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - REMOTE
+- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8477952) - REMOTE
 - **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8353044) - Atlanta, Georgia, United States; Dallas, Texas, United States; Los Angeles, California, United States; New York City, New York, United States
-- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385662) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
+- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385664) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
 ### Internships (7)
 
 - **Crusoe Energy** (Cleantech) - [Procurement / Strategic Sourcing Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) - Denver, CO - US
 - **Redwood Materials** (Cleantech) - [Power Systems Intern](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) - San Francisco, California, United States
 - **The Brattle Group** (Energy Consulting) - [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) - Boston, Massachusetts, United States
-- **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) - Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States
+- **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) - Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States
 - **The Brattle Group** (Energy Consulting) - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States
 - **Idaho National Laboratory** (National Lab) - [METALLIC Intern - Summer 2027](https://www.adzuna.com/details/6006214557?utm_medium=api&utm_source=7de842cf) - Eagle Rock, Bonneville County
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (23)
+### Other matches (22)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [New Markets Growth](https://jobs.ashbyhq.com/base-power/f7d60b6b-45fa-4deb-b86e-423ffb92f387) - Austin, TX
@@ -65,7 +66,6 @@
 - **Moment Energy** (Cleantech) - [Battery Data Scientist - Diagnostics and Prognostics](https://job-boards.greenhouse.io/momentenergy/jobs/4530177009) - Surrey, BC
 - **Fastmarkets** (Commodities) - [Price Reporter, Metals](https://jobs.smartrecruiters.com/fastmarkets/744000166928799) - Chicago, IL, United States; Houston, TX, United States; Oregon City, OR, United States; Pennsylvania Furnace, PA, United States
 - **Keystone Strategy** (Consulting) - [Full-Time Economist 2027 ](https://www.keystone.com/careers?gh_jid=8147819) - Boston, New York City, San Francisco, Seattle, Washington D.C.
-- **McKinsey & Company** (Consulting) - [Specialist - Metals and Critical Minerals](https://www.adzuna.com/details/5945532880?utm_medium=api&utm_source=7de842cf) - Boston, Suffolk County
 - **Sierra Club** (Energy Policy) - [Clean Energy Organizer](https://jobs.lever.co/sierraclub/280b701b-da9a-46e1-a652-a3221e03b62f) - McAllen, TX
 - **Bureau of Economic Analysis** (Government) - [Economist](https://www.usajobs.gov:443/job/889011800) - Suitland, Maryland
 - **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/894988500) - Green Bay, Wisconsin; Punta Gorda, Florida; Raleigh, North Carolina
@@ -83,7 +83,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 17, total open matches: 90._
+_Companies checked: 99, errors: 16, total open matches: 91._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -100,6 +100,5 @@ Companies that failed this run (check slug/config):
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
 - Urban Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://urban.wd115.myworkdayjobs.com/wday/cxs/urban/Urban-Careers/jobs
-- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
