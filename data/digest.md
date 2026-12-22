@@ -1,8 +1,8 @@
 # Job digest - 2026-12-22
 
-**70 open roles** across 43 firms.
+**73 open roles** across 46 firms.
 
-### New-grad / full-time (41)
+### New-grad / full-time (44)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -17,7 +17,7 @@
 - **Gunvor Group** (Commodities) - [EPA Trading Compliance Analyst](https://www.adzuna.com/details/5989459315?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Trafigura** (Commodities) - [Trading Compliance Analyst](https://www.adzuna.com/details/5992491821?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Deloitte** (Consulting) - [Project Analyst, Sanctions Forensics and Investigations](https://www.adzuna.com/details/5891642866?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
-- **Keystone Strategy** (Consulting) - [Summer Consultant, MBA (2027)](https://www.keystone.com/careers?gh_jid=8400450) - Boston, New York, San Francisco, Seattle, Washington D.C.
+- **Sila Nanotechnologies** (Critical Minerals) - [Finance Leadership Rotational Analyst](https://job-boards.greenhouse.io/silananotechnologies/jobs/8499020) - Alameda, CA
 - **Charles River Associates** (Energy Consulting) - [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) - Washington, DC, United States
 - **FTI Consulting** (Energy Consulting) - [Consultant, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Chicago-IL/Consultant--Risk---Investigations_JR262339) - Chicago, IL
 - **FTI Consulting** (Energy Consulting) - [Consultant, Public Affairs - Energy](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Washington-DC/Consultant--Public-Affairs---Energy_JR262340-1) - Washington, DC
@@ -28,8 +28,11 @@
 - **FTI Consulting** (Energy Consulting) - [Research Analyst, Digital & Insights](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Washington-DC/Research-Analyst--Digital---Insights_JR261393) - Washington DC
 - **The Brattle Group** (Energy Consulting) - [Summer Energy Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764505005) - Boston, Massachusetts, United States
 - **Bipartisan Policy Center** (Energy Policy) - [Policy Analyst, Energy Program](https://www.adzuna.com/details/5988163970?utm_medium=api&utm_source=7de842cf) - Washington, D.C., US
+- **RMI** (Energy Policy) - [Associate/Senior Associate, Grid Digitization - Africa Energy Program](https://rockymountain.wd1.myworkdayjobs.com/en-US/RMI/job/Remote---International/Associate-Senior-Associate--Grid-Digitization---Africa-Energy-Program_R-101682) - REMOTE
+- **RMI** (Energy Policy) - [Associate, Electricity Planning - Africa Energy Program (Nigeria)](https://rockymountain.wd1.myworkdayjobs.com/en-US/RMI/job/Remote---International/Associate--Electricity-Planning---Africa-Energy-Program--Nigeria-_R-101675) - REMOTE
 - **AECOM** (Env Consulting) - [Sustainability Consultant](https://www.adzuna.com/details/6010054914?utm_medium=api&utm_source=7de842cf) - Orange, Orange County
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
+- **Bureau of Industry and Security** (Government) - [Trade and Industry Analyst](https://www.usajobs.gov:443/job/897629500) - Washington, District of Columbia
 - **DHS Headquarters** (Government) - [Program Analyst (Data Analytics)](https://www.usajobs.gov:443/job/896201300) - Washington, District of Columbia
 - **Department of Energy Headquarters** (Government) - [Operations Research Analyst](https://www.usajobs.gov:443/job/896892800) - San Francisco, California
 - **Federal Energy Regulatory Commission** (Government) - [Energy Industry Analyst (Electric)](https://www.usajobs.gov:443/job/897037100) - Washington, District of Columbia
@@ -83,7 +86,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 16, total open matches: 91._
+_Companies checked: 99, errors: 13, total open matches: 94._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -94,11 +97,8 @@ Companies that failed this run (check slug/config):
 - Booz Allen Hamilton: HTTPError: 429 Client Error: Too Many Requests for url: https://bah.wd1.myworkdayjobs.com/wday/cxs/bah/BAH_Jobs/jobs
 - ERM: HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs
 - Wood Mackenzie: HTTPError: 429 Client Error: Too Many Requests for url: https://woodmac.wd3.myworkdayjobs.com/wday/cxs/woodmac/woodmaccareers/jobs
-- RMI: HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs
-- World Resources Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs
 - Environmental Defense Fund: HTTPError: 429 Client Error: Too Many Requests for url: https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv_edf/EDF_External_Careers/jobs
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
-- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
