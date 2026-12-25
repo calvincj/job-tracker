@@ -1,8 +1,8 @@
 # Job digest - 2026-12-25
 
-**66 open roles** across 40 firms.
+**65 open roles** across 39 firms.
 
-### New-grad / full-time (37)
+### New-grad / full-time (36)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -14,7 +14,6 @@
 - **Fervo Energy** (Cleantech) - [Energy Associate, Geoblock](https://job-boards.greenhouse.io/fervoenergy/jobs/4432673009) - Houston, TX; Oakland, CA; Reno, NV
 - **ON.energy** (Cleantech) - [Corporate Development Associate](https://job-boards.greenhouse.io/onenergy/jobs/4465949009) - United States
 - **Voltus** (Cleantech) - [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) - REMOTE
-- **Gunvor Group** (Commodities) - [EPA Trading Compliance Analyst](https://www.adzuna.com/details/5989459315?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Trafigura** (Commodities) - [Trading Compliance Analyst](https://www.adzuna.com/details/5992491821?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
 - **Deloitte** (Consulting) - [Project Analyst, Sanctions Forensics and Investigations](https://www.adzuna.com/details/5891642866?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 - **Charles River Associates** (Energy Consulting) - [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) - Washington, DC, United States
@@ -79,7 +78,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 16, total open matches: 85._
+_Companies checked: 99, errors: 18, total open matches: 84._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -95,6 +94,8 @@ Companies that failed this run (check slug/config):
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
 - Altana AI: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/altanaai/jobs?content=true
+- Brookings Institution: HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/brookings?mode=json
 - Urban Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://urban.wd115.myworkdayjobs.com/wday/cxs/urban/Urban-Careers/jobs
+- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
