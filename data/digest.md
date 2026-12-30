@@ -1,8 +1,8 @@
-# Job digest - 2026-12-29
+# Job digest - 2026-12-30
 
-**57 open roles** across 36 firms.
+**53 open roles** across 33 firms.
 
-### New-grad / full-time (36)
+### New-grad / full-time (33)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -15,7 +15,6 @@
 - **ON.energy** (Cleantech) - [Corporate Development Associate](https://job-boards.greenhouse.io/onenergy/jobs/4465949009) - United States
 - **Voltus** (Cleantech) - [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) - REMOTE
 - **Trafigura** (Commodities) - [Trading Compliance Analyst](https://www.adzuna.com/details/5992491821?utm_medium=api&utm_source=7de842cf) - Houston, Harris County
-- **Deloitte** (Consulting) - [Project Analyst, Sanctions Forensics and Investigations](https://www.adzuna.com/details/5891642866?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 - **Charles River Associates** (Energy Consulting) - [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) - Washington, DC, United States
 - **FTI Consulting** (Energy Consulting) - [Consultant, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Chicago-IL/Consultant--Risk---Investigations_JR262339) - Chicago, IL
 - **FTI Consulting** (Energy Consulting) - [Consultant, Public Affairs - Energy](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Washington-DC/Consultant--Public-Affairs---Energy_JR262340-1) - Washington, DC
@@ -27,8 +26,6 @@
 - **Bipartisan Policy Center** (Energy Policy) - [Policy Analyst, Energy Program](https://www.adzuna.com/details/5988163970?utm_medium=api&utm_source=7de842cf) - Washington, D.C., US
 - **AECOM** (Env Consulting) - [Sustainability Consultant](https://www.adzuna.com/details/6010054914?utm_medium=api&utm_source=7de842cf) - Orange, Orange County
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
-- **Bureau of Industry and Security** (Government) - [Trade and Industry Analyst](https://www.usajobs.gov:443/job/897629500) - Washington, District of Columbia
-- **Department of Energy Headquarters** (Government) - [Management and Program Analyst (Policy Development and Coordination)](https://www.usajobs.gov:443/job/897768900) - Washington, District of Columbia
 - **Federal Energy Regulatory Commission** (Government) - [Energy Industry Analyst (Electric)](https://www.usajobs.gov:443/job/897037100) - Washington, District of Columbia
 - **Library of Congress** (Government) - [Analyst in Environmental Policy (Air Pollution)](https://www.usajobs.gov:443/job/895655000) - Washington, District of Columbia
 - **Kpler** (Market Intelligence) - [Power Market Analyst](https://jobs.lever.co/kpler/5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857) - Colorado
@@ -37,8 +34,8 @@
 - **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5327910007) - San Diego, California, United States; San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
 - **Flexport** (Trade & Supply Chain) - [Customs Analyst](https://job-boards.greenhouse.io/flexport/jobs/8401594) - Manchester, England
-- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - REMOTE
-- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8353044) - Atlanta, Georgia, United States; Dallas, Texas, United States; New York City, New York, United States; San Francisco, California, United States
+- **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8477952) - REMOTE
+- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8512086) - Atlanta, Georgia, United States; Dallas, Texas, United States; New York City, New York, United States; San Francisco, California, United States
 - **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385664) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
 ### Internships (4)
@@ -49,7 +46,7 @@
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (17)
+### Other matches (16)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [Utility Partnerships](https://jobs.ashbyhq.com/base-power/157e9d28-9b10-4927-bc12-2808ff2e8b0d) - Austin, TX
@@ -61,7 +58,6 @@
 - **Bureau of Reclamation** (Government) - [Economist](https://www.usajobs.gov:443/job/895939500) - Lakewood, Colorado
 - **Department of Energy Headquarters** (Government) - [Research Physical Scientist (Mining & Processing Division of the Coal Center of Excellence)](https://www.usajobs.gov:443/job/897708400) - Multiple Locations
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
-- **Environmental Protection Agency** (Government) - [Economist](https://www.usajobs.gov:443/job/897280000) - Washington, District of Columbia
 - **Office of the Secretary of Transportation** (Government) - [Aviation Policy Advisor (ICAO Attache) (Open to both U.S. Citizens and Federal Employees)](https://www.usajobs.gov:443/job/894497500) - Multiple Locations
 - **Securities and Exchange Commission** (Government) - [Financial Economist](https://www.usajobs.gov:443/job/885040000) - Washington, District of Columbia
 - **U.S. Census Bureau** (Government) - [Economist](https://www.usajobs.gov:443/job/898102100) - Suitland, Maryland
@@ -70,7 +66,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 16, total open matches: 72._
+_Companies checked: 99, errors: 18, total open matches: 67._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -82,10 +78,12 @@ Companies that failed this run (check slug/config):
 - ERM: HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs
 - Wood Mackenzie: HTTPError: 429 Client Error: Too Many Requests for url: https://woodmac.wd3.myworkdayjobs.com/wday/cxs/woodmac/woodmaccareers/jobs
 - RMI: HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs
+- World Resources Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs
 - Environmental Defense Fund: HTTPError: 429 Client Error: Too Many Requests for url: https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv_edf/EDF_External_Careers/jobs
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
 - Altana AI: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/altanaai/jobs?content=true
 - Urban Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://urban.wd115.myworkdayjobs.com/wday/cxs/urban/Urban-Careers/jobs
+- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
