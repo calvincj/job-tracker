@@ -1,8 +1,8 @@
-# Job digest - 2026-12-30
+# Job digest - 2026-12-31
 
-**55 open roles** across 35 firms.
+**50 open roles** across 30 firms.
 
-### New-grad / full-time (34)
+### New-grad / full-time (33)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -26,7 +26,6 @@
 - **Bipartisan Policy Center** (Energy Policy) - [Policy Analyst, Energy Program](https://www.adzuna.com/details/5988163970?utm_medium=api&utm_source=7de842cf) - Washington, D.C., US
 - **AECOM** (Env Consulting) - [Sustainability Consultant](https://www.adzuna.com/details/6010054914?utm_medium=api&utm_source=7de842cf) - Orange, Orange County
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
-- **Federal Energy Regulatory Commission** (Government) - [Energy Industry Analyst (Electric)](https://www.usajobs.gov:443/job/897037100) - Washington, District of Columbia
 - **Library of Congress** (Government) - [Analyst in Environmental Policy (Air Pollution)](https://www.usajobs.gov:443/job/895655000) - Washington, District of Columbia
 - **Kpler** (Market Intelligence) - [Power Market Analyst](https://jobs.lever.co/kpler/5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857) - Colorado
 - **Oak Ridge National Laboratory** (National Lab) - [Supply Chain Analyst](https://www.adzuna.com/details/6007584578?utm_medium=api&utm_source=7de842cf) - Oak Ridge, Anderson County
@@ -47,7 +46,7 @@
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (17)
+### Other matches (13)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [Utility Partnerships](https://jobs.ashbyhq.com/base-power/157e9d28-9b10-4927-bc12-2808ff2e8b0d) - Austin, TX
@@ -55,20 +54,16 @@
 - **Fastmarkets** (Commodities) - [Price Reporter - Metals](https://jobs.smartrecruiters.com/fastmarkets/744000168773972) - Chicago, IL, United States; Houston, TX, United States; Oregon City, OR, United States; Pennsylvania Furnace, PA, United States
 - **Sierra Club** (Energy Policy) - [Clean Energy Organizer](https://jobs.lever.co/sierraclub/280b701b-da9a-46e1-a652-a3221e03b62f) - McAllen, TX
 - **Bureau of Economic Analysis** (Government) - [Economist](https://www.usajobs.gov:443/job/889011800) - Suitland, Maryland
-- **Bureau of Labor Statistics** (Government) - [Economic Assistant (Part-Time)](https://www.usajobs.gov:443/job/894988500) - Green Bay, Wisconsin
 - **Bureau of Reclamation** (Government) - [Economist](https://www.usajobs.gov:443/job/895939500) - Lakewood, Colorado
 - **Department of Energy Headquarters** (Government) - [Research Physical Scientist (Mining & Processing Division of the Coal Center of Excellence)](https://www.usajobs.gov:443/job/897708400) - Multiple Locations
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
-- **Office of the Secretary of Transportation** (Government) - [Aviation Policy Advisor (ICAO Attache) (Open to both U.S. Citizens and Federal Employees)](https://www.usajobs.gov:443/job/894497500) - Multiple Locations
-- **Securities and Exchange Commission** (Government) - [Financial Economist](https://www.usajobs.gov:443/job/885040000) - Washington, District of Columbia
 - **U.S. Census Bureau** (Government) - [Economist](https://www.usajobs.gov:443/job/898102100) - Suitland, Maryland
 - **CAISO** (Grid) - [Power Systems Forecaster Specialist (Hybrid - Special Schedule)](https://jobs.smartrecruiters.com/CaliforniaISO/744000168327169) - Folsom, CA, United States
-- **Urban Institute** (Think Tank) - [Research Assistant (Family and Financial Well-Being)](https://urban.wd115.myworkdayjobs.com/en-US/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1) - The Urban Institute (DC)
 - **Flexport** (Trade & Supply Chain) - [Customs Specialist](https://job-boards.greenhouse.io/flexport/jobs/8286860) - Los Angeles, California, United States
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 17, total open matches: 69._
+_Companies checked: 99, errors: 17, total open matches: 63._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -80,11 +75,11 @@ Companies that failed this run (check slug/config):
 - ERM: HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs
 - Wood Mackenzie: HTTPError: 429 Client Error: Too Many Requests for url: https://woodmac.wd3.myworkdayjobs.com/wday/cxs/woodmac/woodmaccareers/jobs
 - RMI: HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs
-- World Resources Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs
 - Environmental Defense Fund: HTTPError: 429 Client Error: Too Many Requests for url: https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv_edf/EDF_External_Careers/jobs
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
 - Altana AI: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/altanaai/jobs?content=true
+- Urban Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://urban.wd115.myworkdayjobs.com/wday/cxs/urban/Urban-Careers/jobs
 - Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
