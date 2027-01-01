@@ -1,8 +1,8 @@
-# Job digest - 2026-12-31
+# Job digest - 2027-01-01
 
-**50 open roles** across 30 firms.
+**49 open roles** across 29 firms.
 
-### New-grad / full-time (32)
+### New-grad / full-time (31)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -27,14 +27,13 @@
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
 - **Library of Congress** (Government) - [Analyst in Environmental Policy (Air Pollution)](https://www.usajobs.gov:443/job/895655000) - Washington, District of Columbia
 - **Kpler** (Market Intelligence) - [Power Market Analyst](https://jobs.lever.co/kpler/5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857) - Colorado
-- **Oak Ridge National Laboratory** (National Lab) - [Supply Chain Analyst](https://www.adzuna.com/details/6007584578?utm_medium=api&utm_source=7de842cf) - Oak Ridge, Anderson County
 - **Apex Clean Energy** (Renewable Developer) - [Grid Integration Summer Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167963989) - Charlottesville, VA, United States
 - **Apex Clean Energy** (Renewable Developer) - [Energy Markets Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167014726) - Charlottesville, VA, United States
 - **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5312868007) - San Diego, California, United States; San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
 - **Flexport** (Trade & Supply Chain) - [Customs Analyst](https://job-boards.greenhouse.io/flexport/jobs/8401594) - Manchester, England
 - **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - REMOTE
-- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8224715) - Atlanta, Georgia, United States; Dallas, Texas, United States; New York City, New York, United States; San Francisco, California, United States
+- **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8512086) - Atlanta, Georgia, United States; Dallas, Texas, United States; San Francisco, California, United States
 - **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385662) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
 ### Internships (4)
@@ -63,7 +62,7 @@
 - **Akin** (Trade Law & Compliance) - [Public Law and Policy Fellow (FARA)](https://www.adzuna.com/details/5945558558?utm_medium=api&utm_source=7de842cf) - Rosslyn, Arlington County
 
 ---
-_Companies checked: 99, errors: 15, total open matches: 63._
+_Companies checked: 99, errors: 15, total open matches: 61._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
