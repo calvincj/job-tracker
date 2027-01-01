@@ -1,6 +1,6 @@
 # Job digest - 2027-01-01
 
-**48 open roles** across 28 firms.
+**49 open roles** across 29 firms.
 
 ### New-grad / full-time (32)
 
@@ -30,12 +30,12 @@
 - **Kpler** (Market Intelligence) - [Power Market Analyst](https://jobs.lever.co/kpler/5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857) - Colorado
 - **Apex Clean Energy** (Renewable Developer) - [Grid Integration Summer Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167963989) - Charlottesville, VA, United States
 - **Apex Clean Energy** (Renewable Developer) - [Energy Markets Associate](https://jobs.smartrecruiters.com/apexcleanenergy/744000167014726) - Charlottesville, VA, United States
-- **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5327910007) - San Diego, California, United States; San Francisco, California, United States
+- **Clearway Energy** (Renewable Developer) - [Analyst, Resource Planning & Grid Integration](https://job-boards.greenhouse.io/clearwayjobs/jobs/5312868007) - San Diego, California, United States; San Francisco, California, United States
 - **Origis Energy** (Renewable Developer) - [Capital Markets Associate](https://job-boards.greenhouse.io/origisenergy/jobs/6252846004) - White Plains, New York, United States
 - **Flexport** (Trade & Supply Chain) - [Customs Analyst](https://job-boards.greenhouse.io/flexport/jobs/8401594) - Manchester, England
 - **Flexport** (Trade & Supply Chain) - [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8263427) - REMOTE
 - **Flexport** (Trade & Supply Chain) - [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8512086) - Atlanta, Georgia, United States; Dallas, Texas, United States; San Francisco, California, United States
-- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8384698) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
+- **Flexport** (Trade & Supply Chain) - [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385662) - Atlanta, Georgia, United States; Dallas, Texas, United States; Bellevue, Washington, United States; New York City, New York, United States; San Francisco, California, United States; Chicago, Illinois, United States; Los Angeles, California, United States
 
 ### Internships (4)
 
@@ -45,7 +45,7 @@
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (12)
+### Other matches (13)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [Utility Partnerships](https://jobs.ashbyhq.com/base-power/157e9d28-9b10-4927-bc12-2808ff2e8b0d) - Austin, TX
@@ -58,10 +58,11 @@
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
 - **U.S. Census Bureau** (Government) - [Economist](https://www.usajobs.gov:443/job/898102100) - Suitland, Maryland
 - **CAISO** (Grid) - [Power Systems Forecaster Specialist (Hybrid - Special Schedule)](https://jobs.smartrecruiters.com/CaliforniaISO/744000168327169) - Folsom, CA, United States
+- **Urban Institute** (Think Tank) - [Research Assistant (Family and Financial Well-Being)](https://urban.wd115.myworkdayjobs.com/en-US/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1) - The Urban Institute (DC)
 - **Flexport** (Trade & Supply Chain) - [Customs Specialist](https://job-boards.greenhouse.io/flexport/jobs/8286860) - Los Angeles, California, United States
 
 ---
-_Companies checked: 99, errors: 18, total open matches: 60._
+_Companies checked: 99, errors: 15, total open matches: 61._
 
 Companies that failed this run (check slug/config):
 - Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
@@ -73,12 +74,9 @@ Companies that failed this run (check slug/config):
 - ERM: HTTPError: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Careers/jobs
 - Wood Mackenzie: HTTPError: 429 Client Error: Too Many Requests for url: https://woodmac.wd3.myworkdayjobs.com/wday/cxs/woodmac/woodmaccareers/jobs
 - RMI: HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs
-- World Resources Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs
 - Environmental Defense Fund: HTTPError: 429 Client Error: Too Many Requests for url: https://osv-edf.wd5.myworkdayjobs.com/wday/cxs/osv_edf/EDF_External_Careers/jobs
 - National Laboratory of the Rockies (NLR, formerly NREL): HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs
 - Albemarle: HTTPError: 429 Client Error: Too Many Requests for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/External/jobs
 - Altana AI: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/altanaai/jobs?content=true
-- Urban Institute: HTTPError: 429 Client Error: Too Many Requests for url: https://urban.wd115.myworkdayjobs.com/wday/cxs/urban/Urban-Careers/jobs
-- Cornerstone Research: HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs
 - Sunrun: HTTPError: 429 Client Error: Too Many Requests for url: https://sunrun.wd5.myworkdayjobs.com/wday/cxs/sunrun/Sunrun_Careers/jobs
 - General Motors: HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs
