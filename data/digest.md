@@ -2,7 +2,7 @@
 
 **49 open roles** across 29 firms.
 
-### New-grad / full-time (31)
+### New-grad / full-time (32)
 
 - **Base Power** (Cleantech) - [Market Analyst](https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4) - Austin, TX
 - **Base Power** (Cleantech) - [Retail Energy Associate (Houston)](https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84) - Houston, TX
@@ -23,6 +23,7 @@
 - **FTI Consulting** (Energy Consulting) - [Consultant, Legal & Compliance Technology](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Shanghai-Hubin-Rd/Consultant--Legal---Compliance-Technology_JR261956) - Shanghai (Hubin Rd)
 - **FTI Consulting** (Energy Consulting) - [Research Analyst, Digital & Insights](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Washington-DC/Research-Analyst--Digital---Insights_JR261393) - Washington DC
 - **The Brattle Group** (Energy Consulting) - [Summer Energy Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764505005) - Boston, Massachusetts, United States
+- **Bipartisan Policy Center** (Energy Policy) - [Policy Analyst, Energy Program](https://www.adzuna.com/details/5988163970?utm_medium=api&utm_source=7de842cf) - Washington, D.C., US
 - **AECOM** (Env Consulting) - [Sustainability Consultant](https://www.adzuna.com/details/6010054914?utm_medium=api&utm_source=7de842cf) - Orange, Orange County
 - **Bureau of Economic Analysis** (Government) - [Economist (Recent Graduate)](https://www.usajobs.gov:443/job/889011200) - Suitland, Maryland
 - **Library of Congress** (Government) - [Analyst in Environmental Policy (Air Pollution)](https://www.usajobs.gov:443/job/895655000) - Washington, District of Columbia
@@ -44,7 +45,7 @@
 - **Planet Labs** (Trade & Supply Chain) - [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) - San Francisco, CA
 
 
-### Other matches (14)
+### Other matches (13)
 
 - **Base Power** (Cleantech) - [Power Trader](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) - Austin, TX
 - **Base Power** (Cleantech) - [Utility Partnerships](https://jobs.ashbyhq.com/base-power/157e9d28-9b10-4927-bc12-2808ff2e8b0d) - Austin, TX
@@ -57,14 +58,15 @@
 - **Department of State Headquarters** (Government) - [Foreign Service Consular Fellow - Arabic, Mandarin Chinese, Portuguese, and/or Spanish Proficiency](https://www.usajobs.gov:443/job/887144300) - Department of State Posts - Overseas and Domestic
 - **U.S. Census Bureau** (Government) - [Economist](https://www.usajobs.gov:443/job/898102100) - Suitland, Maryland
 - **CAISO** (Grid) - [Power Systems Forecaster Specialist (Hybrid - Special Schedule)](https://jobs.smartrecruiters.com/CaliforniaISO/744000168327169) - Folsom, CA, United States
-- **ERCOT** (Grid) - [Advisor - Grid Interconnection](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Principal--Grid-Interconnection_R2333-1) - Austin, TX
 - **Urban Institute** (Think Tank) - [Research Assistant (Family and Financial Well-Being)](https://urban.wd115.myworkdayjobs.com/en-US/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1) - The Urban Institute (DC)
 - **Flexport** (Trade & Supply Chain) - [Customs Specialist](https://job-boards.greenhouse.io/flexport/jobs/8286860) - Los Angeles, California, United States
 
 ---
-_Companies checked: 99, errors: 13, total open matches: 61._
+_Companies checked: 99, errors: 15, total open matches: 61._
 
 Companies that failed this run (check slug/config):
+- Duke Energy: HTTPError: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/Search/jobs
+- ERCOT: HTTPError: 429 Client Error: Too Many Requests for url: https://ercot.wd1.myworkdayjobs.com/wday/cxs/ercot/ercot_careers/jobs
 - Baker Tilly: HTTPError: 429 Client Error: Too Many Requests for url: https://bakertilly.wd5.myworkdayjobs.com/wday/cxs/bakertilly/BTCareers/jobs
 - ICF: HTTPError: 429 Client Error: Too Many Requests for url: https://icf.wd5.myworkdayjobs.com/wday/cxs/icf/ICFExternal_Career_Site/jobs
 - Guidehouse: HTTPError: 429 Client Error: Too Many Requests for url: https://guidehouse.wd1.myworkdayjobs.com/wday/cxs/guidehouse/External/jobs
